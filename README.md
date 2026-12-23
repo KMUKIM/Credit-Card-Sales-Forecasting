@@ -21,7 +21,7 @@ python -m notebook notebooks/dacon-random-forest.ipynb
 
 Run all cells. The [team notebook](notebooks/dacon-random-forest.ipynb) fits the 15-feature baseline, selects features by backward elimination, refits a 500-tree Random Forest, and writes `predictions/submission.csv` with columns `store_id` and `amount`. Its historical validation design uses December 2018–February 2019 as the holdout and builds store and group aggregates from the full transaction history before splitting. Those aggregates include holdout-period information.
 
-The presentation reports **738,222 validation MAE** and **775,359 test MAE**, with 11 selected features. The available saved team notebook shows **754,222.43 validation MAE** and 12 features. The runnable notebook includes compatibility and data-preparation fixes, including parsing the supplied holiday dates and ensuring one forecast row per store and month. Its validation scores are printed during execution. The competition test labels are unavailable in the project.
+The presentation reports **738,222 validation MAE** and **775,359 test MAE**, with 11 selected features. The available saved team notebook shows **754,222.43 validation MAE** and 12 features. The published notebook selects **11 features** and scores **751,679.05 validation MAE** when run with pandas 2.2.3 and scikit-learn 1.6.1. It includes compatibility and data-preparation fixes, including parsing the supplied holiday dates and ensuring one forecast row per store and month. The competition test labels are unavailable in the project.
 
 ## Run the reconstructed improvement experiments
 
