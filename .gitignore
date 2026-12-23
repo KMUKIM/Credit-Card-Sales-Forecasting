@@ -1,0 +1,6 @@
+funda_train.csv
+predictions/
+tmp/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
