@@ -9,7 +9,7 @@ This project reviews Donghwan Lee’s second-place Random Forest solution to the
 - **Researcher** · Hyunjoon Kim, Kookmin University
 - **Major** · Department of Commerce and Finance
 - **Second major** · Department of AI, Big Data & Management
-- **Faculty advisor** · **Yoonho Cho**, Professor, Department of AI, Big Data & Management, Kookmin University
+- **Faculty advisor** · Yoonho Cho, Professor, Department of AI, Big Data & Management, Kookmin University
 - **Project period** · September–December 2025
 
 ## Presentation
