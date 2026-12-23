@@ -4,9 +4,17 @@ This project reviews Donghwan Lee’s second-place Random Forest solution to the
 
 [DACON competition and data](https://dacon.io/competitions/official/140472/data) · [Second-place solution](https://dacon.io/competitions/official/140472/codeshare/420)
 
+## Project details
+
+- **Researcher** · Hyunjoon Kim, Kookmin University
+- **Major** · Department of Commerce and Finance
+- **Second major** · Department of AI, Big Data & Management
+- **Faculty advisor** · **Yoonho Cho**, Professor, Department of AI, Big Data & Management, Kookmin University
+- **Project period** · September–December 2025
+
 ## Presentation
 
-[English PDF](output/pdf/credit-card-sales-forecasting-en.pdf) · [Korean source PDF](output/pdf/credit-card-sales-forecasting-ko.pdf)
+- **Presentation Materials** · [Google Drive](https://drive.google.com/file/d/15faPctkKtmsI5OWYiTF7WQi1VxBVnTOa/view?usp=sharing) · [English PDF](output/pdf/credit-card-sales-forecasting-en.pdf) · [Korean source PDF](output/pdf/credit-card-sales-forecasting-ko.pdf)
 
 The deck covers monthly aggregation, zero filling, calendar and weather features, store and business aggregates, exploratory analysis, backward feature elimination, and the improvement attempts. The English edition preserves the slide layout, figures, code examples, and reported results. Dataset strings inside the source code and chart images are retained.
 
